@@ -1,0 +1,37 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "A shop had ₹8,000. The owner spent ₹2,450 on goods and earned ₹1,875 in the evening. To find the new total money, you should:",
+    "options": [
+      "Add ₹2,450 and ₹1,875 to ₹8,000",
+      "Subtract both amounts from ₹8,000",
+      "Subtract ₹2,450, then add ₹1,875",
+      "Add ₹2,450, then subtract ₹1,875"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "A school bus can carry 72 students. On Monday, 58 students got on, and 9 got off after the first stop. How many students were still on the bus?",
+    "options": ["49", "63", "67", "61"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "An event had 1,500 tickets. 725 tickets were sold online, and 568 were sold at the gate. How many tickets are unsold?",
+    "options": ["207", "197", "257", "205"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "In a marathon, 1,285 runners started the race. After 9 km, 368 dropped out. At 15 km, 427 more dropped out. How many runners completed the race?",
+    "options": ["490", "500", "515", "490"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "A zoo had 468 birds in total. After moving 175 birds to another zoo, they received 248 new birds. Later, 189 birds were released into the wild. How many birds are there now?",
+    "options": ["352", "379", "452", "392"],
+    "correct": 0
+  }
+]
